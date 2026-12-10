@@ -61,7 +61,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.3.6",
     "playwright": "^1.62.1",
-    "shadcn": "^4.16.2",
+    "shadcn": "^4.24.1",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.12",
